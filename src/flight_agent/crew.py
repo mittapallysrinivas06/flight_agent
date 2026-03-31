@@ -14,10 +14,10 @@ class FlightAgent():
     agents: list[BaseAgent]
     tasks: list[Task]
 
-    #agents_config = "config/agents.yaml"
-   # tasks_config = "config/tasks.yaml"
-    agents_config="C:\\AI\\projects\\AgenticAI_crew\\flight_agent\\src\\flight_agent\\config\\agents.yaml"
-    tasks_config="C:\\AI\\projects\\AgenticAI_crew\\flight_agent\\src\\flight_agent\\config\\tasks.yaml"
+    agents_config = "config/agents.yaml"
+    tasks_config = "config/tasks.yaml"
+    #agents_config="C:\\AI\\projects\\AgenticAI_crew\\flight_agent\\src\\flight_agent\\config\\agents.yaml"
+    #tasks_config="C:\\AI\\projects\\AgenticAI_crew\\flight_agent\\src\\flight_agent\\config\\tasks.yaml"
     # Learn more about YAML configuration files here:
     # Agents: https://docs.crewai.com/concepts/agents#yaml-configuration-recommended
     # Tasks: https://docs.crewai.com/concepts/tasks#yaml-configuration-recommended
